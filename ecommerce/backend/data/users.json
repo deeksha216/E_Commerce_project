@@ -1,0 +1,11 @@
+[
+  {
+    "id": "u_admin",
+    "name": "Store Admin",
+    "email": "admin@example.com",
+    "password": "$2a$10$vJGRowDPzsa4HTNE.NFvz.ZUF.B7jZO2CJnGCPtNr9tYFIqfCzEnW",
+    "role": "admin",
+    "cart": [],
+    "createdAt": "2026-07-04T04:41:16.191Z"
+  }
+]

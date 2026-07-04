@@ -1,0 +1,62 @@
+[
+  {
+    "id": "p_1001",
+    "name": "Wireless Headphones",
+    "description": "Over-ear wireless headphones with noise cancellation and 30-hour battery life.",
+    "price": 79.99,
+    "category": "Electronics",
+    "stock": 25,
+    "image": "https://placehold.co/400x400/6366f1/white?text=Headphones",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  },
+  {
+    "id": "p_1002",
+    "name": "Running Shoes",
+    "description": "Lightweight breathable running shoes with cushioned sole for daily training.",
+    "price": 54.5,
+    "category": "Footwear",
+    "stock": 40,
+    "image": "https://placehold.co/400x400/16a34a/white?text=Shoes",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  },
+  {
+    "id": "p_1003",
+    "name": "Stainless Steel Water Bottle",
+    "description": "Insulated 750ml water bottle, keeps drinks cold for 24 hours or hot for 12.",
+    "price": 18.99,
+    "category": "Home & Kitchen",
+    "stock": 100,
+    "image": "https://placehold.co/400x400/0891b2/white?text=Bottle",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  },
+  {
+    "id": "p_1004",
+    "name": "Mechanical Keyboard",
+    "description": "Compact 65% mechanical keyboard with hot-swappable switches and RGB lighting.",
+    "price": 89,
+    "category": "Electronics",
+    "stock": 15,
+    "image": "https://placehold.co/400x400/dc2626/white?text=Keyboard",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  },
+  {
+    "id": "p_1005",
+    "name": "Canvas Backpack",
+    "description": "Durable canvas backpack with padded laptop sleeve, fits up to 15-inch laptops.",
+    "price": 42,
+    "category": "Accessories",
+    "stock": 30,
+    "image": "https://placehold.co/400x400/ca8a04/white?text=Backpack",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  },
+  {
+    "id": "p_1006",
+    "name": "Yoga Mat",
+    "description": "Non-slip 6mm yoga mat with carrying strap, ideal for home workouts.",
+    "price": 24.99,
+    "category": "Sports & Fitness",
+    "stock": 60,
+    "image": "https://placehold.co/400x400/9333ea/white?text=Yoga+Mat",
+    "createdAt": "2026-07-04T04:41:16.220Z"
+  }
+]
